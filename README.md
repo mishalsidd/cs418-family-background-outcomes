@@ -2,7 +2,7 @@
 
 # CS 418 Group Project: Asha, Mishal, Safiyyah, Saima
 
-### Group's Research Question (Tentative): How strongly do early childhood family income and parental education levels predict adult earning potential and employment status?
+### Group's Research Question: How strongly do early childhood family income and parental education levels predict adult earning potential and employment status?
 
 ## Main Findings (Narrative Analysis)
 

@@ -4,6 +4,8 @@
 
 ### Group's Research Question: Do early childhood family income and parental education levels predict adult earning potential and employment status?
 
+**[Read the one-page summary of this project](PUBLIC-REPORT.md)**
+
 ## Main Findings (Narrative Analysis)
 
 - Among 3,847 NLSY97 respondents with valid childhood income and positive adult wages, a 10-percentile-point increase in childhood family income rank was associated with a 2.95-percentile-point increase in adult earnings rank (95% CI: 2.64–3.25), although childhood income rank explained only 8.7% of the variation in adult earnings rank.

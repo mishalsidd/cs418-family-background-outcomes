@@ -7,6 +7,10 @@ Family background was also related to whether people earned anything at all. For
 Finally, we checked whether our result was consistent across datasets. Opportunity Insights measured the same relationship with national tax records. Despite differences in how income was collected and measured, both showed nearly identical results. For every 10-spot rise in parental income rank, the adult earnings rank was about 3 spots higher. Other relationships such as age, gender, and income measurement showed that the overall pattern remained consistent.
 These patterns across thousands of people do not prove that income itself causes better outcomes. However, two different sources agreed that where a child starts matters, though it did not dictate their future.
 
-![Figure 1: Link between childhood family income and adult earnings, before and after accounting for other factors.](figures/finding-one.png) 
+![Figure 1](figures/finding-one.png)
 
-![Figure 2: Share of adults with any earnings, by childhood family income group.](figures/finding-three.png)
+*Figure 1: Link between childhood family income and adult earnings, before and after accounting for other factors.*
+
+![Figure 2](figures/finding-three.png)
+
+*Figure 2: Share of adults with any earnings, by childhood family income group.*
